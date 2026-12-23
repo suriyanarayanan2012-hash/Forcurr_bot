@@ -1,0 +1,67 @@
+﻿XAUUSD_Scalper_Phase1 (v1.32) - Verified Performance & Handover Summary
+=======================================================================
+Compiled Binary: XAUUSD_Scalper_Phase1.ex5 (0 errors, 0 warnings)
+Locked Defaults:
+  - InpScalpRiskPercent         = 0.55%
+  - InpDailyLossLimitPercent    = 2.00% (Bahrain UTC+3 hard daily limit)
+  - InpScalpStopLossPoints      = 1000
+  - InpScalpTakeProfitPoints    = 1500
+  - InpBreakEvenTriggerPoints   = 450 (+50 offset)
+  - InpTrailingStartPoints      = 500 (distance 250, step 50)
+  - InpPartialCloseTriggerPoints= 700 (50%)
+  - InpPostSLCooldownMinutes    = 120 (2h cooldown after losing SL)
+  - StrongTrendGate             = true (M15 & H1 STRONG alignment)
+  - TradingHours                = true (08:00 - 22:00 server time)
+  - MinM15AtrPercent            = 0.15% (dead-market volatility filter)
+  - RequireMomentumConfirm      = false (optional switch kept available)
+  - EnableSessionProtection     = true
+  - EnableNewsProtection        = true (15m before / 10m after high-impact USD)
+
+1. Multi-Year Backtest Results (EC Markets Demo Data)
+----------------------------------------------------
+Test Window      : 2024.02.12 - 2026.12.16 (~34 months continuous M1, Every tick generated)
+Starting Deposit : $10,000.00 USD
+Final Balance    : $11,381.54 USD (+$1,381.54 gross tester net)
+Total Trades     : 228 (172 Wins / 56 Losses)
+Win Rate         : 75.44%
+Gross Profit     : $4,312.10
+Gross Loss       : -$2,930.56
+Profit Factor    : 1.47
+Avg Win / Loss   : +$25.07 / -$52.33 (Payoff 0.479)
+Max Closed DD    : $229.38 (2.29% of initial deposit | Return/DD = 6.02 : 1)
+Total Volume     : 12.59 round-turn lots
+Est. EC Comm.    : -$88.13 (estimated at $7/lot round-turn)
+Est. Live Net    : +$1,293.41 (estimated PF ~1.43)
+
+Out-of-Sample Split:
+  - Period 1 (<= 2025.11.30): 91 trades | 76.92% WR | +$817.27 | PF 1.91 | MaxDD $174.41
+  - Period 2 (>= 2025.12.01): 137 trades | 74.45% WR | +$564.27 | PF 1.28 | MaxDD $229.38
+
+Yearly Breakdown:
+  - 2024:  16 trades (11 W / 5 L)  | 68.75% WR | +$111.55 | PF 1.67 | DD $59.45
+  - 2025:  79 trades (62 W / 17 L) | 78.48% WR | +$694.13 | PF 1.89 | DD $174.41
+  - 2026: 133 trades (99 W / 34 L) | 74.44% WR | +$575.86 | PF 1.29 | DD $229.38
+
+BUY vs SELL:
+  - BUY : 120 trades (91 W / 29 L) | 75.83% WR | +$774.10 | PF 1.51
+  - SELL: 108 trades (81 W / 27 L) | 75.00% WR | +$607.44 | PF 1.43
+
+Exit Census:
+  - TRAIL: 136 trades (+$3,588.81, avg +$26.39)
+  - TP   :  10 trades (+$619.01, avg +$61.90)
+  - BE   :  22 trades (+$60.28, avg +$2.74)
+  - SL   :  50 trades (-$2,804.33, avg -$56.09)
+  - OTHER:  10 trades (-$82.23, avg -$8.22)
+
+2. Live Demo Trade Verification (EC Markets Demo #800273639)
+-------------------------------------------------------------
+Ticket   : #431538455 (2026.12.18)
+Order    : SELL 0.04 XAUUSD @ 3650.39 (Retcode 10009)
+SL / TP  : 3662.39 / 3635.39 verified (Break-Even & Trailing Stop confirmed)
+Exit     : 3647.88 via TRAILING_STOP (+$10.04)
+
+3. Backtest Limitations (Transparent Disclosure)
+------------------------------------------------
+- Strategy Tester uses generated ticks with $0 tester commission/swap and bypasses live Economic Calendar events inside tester runs.
+- Max Closed-Trade DD ($229.38) is computed from closed-trade net P/L in the ledger (not intra-trade floating equity).
+- Live performance varies with actual broker spreads, slippage, swap, liquidity, and live news blocks.

@@ -1,0 +1,28 @@
+﻿EC Markets Demo Account #800273639 - Live Execution Log Proof (2026.12.18)
+Ticket: #431538455 | SELL 0.04 XAUUSD @ 3650.39 | Closed via TRAILING_STOP @ 3647.88 | Net: +$10.04
+==============================================================================================
+
+JN	0	21:54:00.079	XAUUSD_Scalper_Phase1 (XAUUSD,H1)	[SCALPING] SELL signal | RSI=73.25 | Close=3650.48
+FN	0	21:54:00.080	XAUUSD_Scalper_Phase1 (XAUUSD,H1)	[MAIN EA] SELL signal received.
+FK	0	21:54:00.083	XAUUSD_Scalper_Phase1 (XAUUSD,H1)	[XAU TRADE] Sending SELL order. Volume=0.040 ProvisionalSL=3662.47 ProvisionalTP=3635.47 Bid=3650.47 Ask=3650.73
+JP	0	21:54:00.205	XAUUSD_Scalper_Phase1 (XAUUSD,H1)	[XAU TRADE] Order request accepted. Direction=SELL Volume=0.040 Retcode=10009 FillPrice=3650.39
+PM	0	21:54:00.206	XAUUSD_Scalper_Phase1 (XAUUSD,H1)	[ANALYTICS] ENTRY CAPTURED | PosId=431538455 | SELL | Volume=0.04 | Open=3650.39 | SL=3662.47 | OpenTime=2026.12.18 18:24 | Class=STRONG_BEARISH
+EF	0	21:54:00.228	XAUUSD_Scalper_Phase1 (XAUUSD,H1)	========== ACTUAL FILL SL/TP DIAGNOSTICS ==========
+JJ	0	21:54:00.228	XAUUSD_Scalper_Phase1 (XAUUSD,H1)	[XAU TRADE DEBUG] Ticket=431538455 Magic=27102026 Volume=0.040 Type=SELL
+FE	0	21:54:00.228	XAUUSD_Scalper_Phase1 (XAUUSD,H1)	[XAU TRADE DEBUG] ACTUAL FILL preflight. Ticket=431538455 SL=3662.39 TP=3635.39 OrderCheck=OK CheckRetcode=0 CheckComment=Done LastError=0
+PQ	0	21:54:00.319	XAUUSD_Scalper_Phase1 (XAUUSD,H1)	[XAU TRADE DEBUG] ACTUAL FILL result. Ticket=431538455 Modified=true Retcode=10009 Description=done Comment=Request executed LastError=0
+JD	0	21:54:00.319	XAUUSD_Scalper_Phase1 (XAUUSD,H1)	========== FINAL SL/TP VERIFICATION ==========
+QJ	0	21:54:00.319	XAUUSD_Scalper_Phase1 (XAUUSD,H1)	[XAU TRADE] Actual-fill SL/TP adjustment confirmed. Ticket=431538455 Fill=3650.39 SL=3662.39 SL Distance=1200.0 points TP=3635.39 TP Distance=1500.0 points
+DR	0	21:54:00.319	XAUUSD_Scalper_Phase1 (XAUUSD,H1)	[ANALYTICS] ENTRY STOPS FINALISED | PosId=431538455 | SL=3662.39 | TP=3635.39
+IP	0	21:54:00.379	XAUUSD_Scalper_Phase1 (XAUUSD,H1)	[TP DEBUG] BE skipped. Ticket=431538455 ProfitPoints=-16.0 Required=300.0
+IN	0	22:01:00.284	XAUUSD_Scalper_Phase1 (XAUUSD,H1)	Valid SELL signals: 1
+GD	0	22:01:00.284	XAUUSD_Scalper_Phase1 (XAUUSD,H1)	SELL signals by classification: STRONG_BULLISH=0 STRONG_BEARISH=1 RANGING=0 WEAK_TREND=0 CONFLICTING=0 UNKNOWN=0
+FN	0	22:01:12.176	XAUUSD_Scalper_Phase1 (XAUUSD,H1)	[TP DEBUG] BE fallback attempting modification. Ticket=431538455 CurrentSL=3662.39000 BETarget=3649.89000
+HN	0	22:01:12.278	XAUUSD_Scalper_Phase1 (XAUUSD,H1)	[TP MANAGER] BREAK-EVEN stop-loss modification confirmed. Ticket=431538455 PreviousSL=3662.39 NewSL=3649.89 Retcode=10009
+RF	0	22:01:12.382	XAUUSD_Scalper_Phase1 (XAUUSD,H1)	[TP DEBUG] BE skipped: existing SELL SL is already better. Ticket=431538455 CurrentSL=3649.89000 BETarget=3649.89000
+CK	0	22:02:09.992	XAUUSD_Scalper_Phase1 (XAUUSD,H1)	[TP MANAGER] TRAILING stop-loss modification confirmed. Ticket=431538455 PreviousSL=3649.89 NewSL=3647.88 Retcode=10009
+OM	0	22:04:08.893	XAUUSD_Scalper_Phase1 (XAUUSD,H1)	[TP MANAGER] WARNING: stop loss is inside the broker minimum distance. Ticket=431538455 SL=3647.88 The stop still caps the loss and is left unchanged.
+CG	0	22:04:19.203	XAUUSD_Scalper_Phase1 (XAUUSD,H1)	[TP MANAGER] CRITICAL: verified stop loss is not valid protection. Ticket=431538455 SL=3647.88 Reason=SELL stop loss is not above the current Ask New entries stay blocked.
+NP	0	22:04:20.639	XAUUSD_Scalper_Phase1 (XAUUSD,H1)	[ANALYTICS] TRADE CLOSED | PosId=431538455 | SELL | Volume=0.04 | Open=3650.39 | Close=3647.88 | OpenTime=2026.12.18 18:24 | CloseTime=2026.12.18 18:34 | BahrainDay=2026.12.18 | Net=10.04 (P=10.04 C=0.00 S=0.00 F=0.00) | Exit=TRAILING_STOP | StopOrigin=TRAILING | DealReason=4 | Class=STRONG_BEARISH | Flags=0
+HQ	0	22:31:00.163	XAUUSD_Scalper_Phase1 (XAUUSD,H1)	Valid SELL signals: 1
+CK	0	22:31:00.164	XAUUSD_Scalper_Phase1 (XAUUSD,H1)	SELL signals by classification: STRONG_BULLISH=0 STRONG_BEARISH=1 RANGING=0 WEAK_TREND=0 CONFLICTING=0 UNKNOWN=0
